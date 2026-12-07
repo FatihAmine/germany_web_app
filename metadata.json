@@ -1,0 +1,6 @@
+{
+  "name": "DeutschLand – تعلم الألمانية عبر المغامرة",
+  "description": "منصة تفاعلية ممتعة لتعلم اللغة الألمانية للناطقين بالعربية من الصفر حتى الاحتراف عبر الخرائط والقصص والألعاب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

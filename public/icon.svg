@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#FFB84D"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="#FFF9F0"/>
+  <!-- Stylized German tricolor ribbon -->
+  <path d="M128 396C166 420 210 434 256 434C302 434 346 420 384 396" stroke="#283044" stroke-width="16" stroke-linecap="round"/>
+  <path d="M150 420C182 438 218 448 256 448C294 448 330 438 362 420" stroke="#FF6B6B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M178 442C202 454 228 460 256 460C284 460 310 454 334 442" stroke="#FFB84D" stroke-width="12" stroke-linecap="round"/>
+  <!-- Cute geometric owl emblem -->
+  <circle cx="256" cy="236" r="126" fill="#65C7A5"/>
+  <path d="M148 158L192 126L218 164Z" fill="#283044"/>
+  <path d="M364 158L320 126L294 164Z" fill="#283044"/>
+  <!-- Eyes -->
+  <circle cx="212" cy="228" r="44" fill="#FFF9F0"/>
+  <circle cx="300" cy="228" r="44" fill="#FFF9F0"/>
+  <circle cx="216" cy="228" r="22" fill="#283044"/>
+  <circle cx="296" cy="228" r="22" fill="#283044"/>
+  <circle cx="223" cy="220" r="8" fill="#FFFFFF"/>
+  <circle cx="303" cy="220" r="8" fill="#FFFFFF"/>
+  <!-- Beak -->
+  <path d="M256 244L238 272H274L256 244Z" fill="#FFB84D"/>
+  <!-- Scarf & badge -->
+  <rect x="180" y="302" width="152" height="36" rx="18" fill="#FFB84D"/>
+  <text x="256" y="327" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="22" fill="#283044">DE</text>
+</svg>
